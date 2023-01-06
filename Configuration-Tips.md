@@ -16,3 +16,12 @@ cluster-one.local
 ```
 
 It means that **YOU MUST** name that instance as `cluster-one`.
+
+### Finding Service CIDR of Instance
+
+It can be queried using:
+
+```bash
+SVCRANGE=$(echo '{"apiVersion":"v1","kind":"Service","metadata":{"name":"tst"},"spec":{"clusterIP":"1.1.1.1","ports":[{"port":443}]}}' | kubectl apply -f - 2>&1 | sed 's/.*valid IPs is //')
+echo $SVCRANGE
+```
