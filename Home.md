@@ -1,6 +1,6 @@
 This wiki page aims to cover
 
-- Physical Instance-Cloud Instance Connection Tutorial
+- [Tutorial for Physical Instance-Cloud Instance Connection](https://github.com/robolaunch/connection-hub-operator/wiki/Tutorial-for-Physical-Instance-Cloud-Instance-Connection)
 - Design of Connection Hub
 - Use Cases
 
