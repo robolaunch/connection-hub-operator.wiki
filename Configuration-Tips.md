@@ -1,4 +1,4 @@
-This document refers to conventions and rules while configuring a connection hub.
+This document refers to some data sources, conventions and rules while configuring a connection hub.
 
 ### Naming Instances
 
