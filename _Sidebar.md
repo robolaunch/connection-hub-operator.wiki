@@ -1,4 +1,4 @@
-- [Home](https://github.com/robolaunch/connection-hub-operator/wiki/robolaunch-Connection-Hub-Wiki)
+- [Home](https://github.com/robolaunch/connection-hub-operator/wiki)
 - [Tutorial for Physical Instance-Cloud Instance Connection]()
   - [1. Setting Up Cloud Instance](https://github.com/robolaunch/connection-hub-operator/wiki/1.-Setting-Up-Cloud-Instance)
   - [2. Setting Up & Connecting Physical Instance](https://github.com/robolaunch/connection-hub-operator/wiki/2.-Setting-Up-&-Connecting-Physical-Instance)
