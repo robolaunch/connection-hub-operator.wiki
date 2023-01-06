@@ -17,6 +17,14 @@ cluster-one.local
 
 It means that **YOU MUST** name that instance as `cluster-one`.
 
+### Finding Cluster CIDR of Instance
+
+It can be queried using:
+
+```bash
+kubectl get nodes <NODE-NAME> -o jsonpath='{.spec.podCIDR}'
+```
+
 ### Finding Service CIDR of Instance
 
 It can be queried using:
