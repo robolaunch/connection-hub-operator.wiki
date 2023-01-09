@@ -6,4 +6,4 @@ This wiki page aims to cover
 
 for this repository.
 
-Please open an issue if docs need to be updated.
+Please open an issue if this documentation need to be updated.
